@@ -1,23 +1,133 @@
-<div align="center">
+<h1 align="center">Hi 👋, I'm Joshna Karajada</h1>
 
-# Hi 👋, I'm Joshna Karajada
+<h3 align="center">
+Aspiring Software Engineer • Full Stack Developer • AI Enthusiast
+</h3>
 
-### Full Stack Developer | B.Tech CSE Student | AI & Web Development Enthusiast
+<p align="center">
+Building secure web applications, exploring AI, and continuously learning modern software engineering.
+</p>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;React+%7C+Node.js+%7C+FastAPI;Building+AI-Powered+Applications;Always+Learning+Something+New" alt="Typing SVG" />
+<p align="center">
 
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/joshna-karajada)
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-orange?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/Joshna_k123)
+
+![Profile Views](https://komarev.com/ghpvc/?username=24211a05q7-ui&style=for-the-badge)
+
+</p>
 
 ---
 
-## 👩‍💻 About Me
+# 👩‍💻 About Me
 
-- 🎓 B.Tech in Computer Science & Engineering at **BVRIT Narsapur**
-- 💻 Interested in Full Stack Development
-- 🤖 Exploring AI-powered applications
-- 🔒 Building secure software solutions
-- 🌱 Currently learning **System Design** and **Backend Architecture**
-- 🚀 Working on **KineticTrust**, **MindVault**, and an **E-commerce Platform**
+🎓 B.Tech Computer Science student at **BVRIT**
+
+💻 Passionate about **Full Stack Development**
+
+🤖 Exploring **Artificial Intelligence** and secure software systems
+
+🚀 Currently building real-world projects using React, Node.js, Express, FastAPI, and MongoDB.
+
+🎯 Open to **Software Development Engineer (SDE) Internship Opportunities**
+
+---
+
+# 🛠 Tech Stack
+
+### Languages
+
+- C
+- Java
+- Python
+- JavaScript
+
+### Frontend
+
+- HTML
+- CSS
+- React
+- Tailwind CSS
+- Vite
+
+### Backend
+
+- Node.js
+- Express.js
+- FastAPI
+
+### Database
+
+- MongoDB
+
+### Tools
+
+- Git
+- GitHub
+- VS Code
+- Postman
+- Render
+- Vercel
+
+---
+
+# 🚀 Featured Projects
+
+## 🔹 KineticTrust
+
+AI-powered fraud detection dashboard that analyzes behavioral signals to help identify suspicious transactions.
+
+**Tech Stack**
+
+- React
+- FastAPI
+- Python
+- JavaScript
+
+---
+
+## 🔹 MindVault (In Progress)
+
+AI-powered knowledge and health management platform using modern web technologies.
+
+**Planned Features**
+
+- JWT Authentication
+
+- AI Chat Assistant
+
+- Personal Health Records
+
+- Knowledge Management
+
+---
+
+# 📚 Currently Learning
+
+- Advanced React
+
+- System Design
+
+- TypeScript
+
+- Next.js
+
+- AI Integration
+
+---
+
+# 📫 Connect With Me
+
+- LinkedIn:
+  https://www.linkedin.com/in/joshna-karajada
+
+- GitHub:
+  https://github.com/24211a05q7-ui
+
+---
+
+⭐ *"Keep learning. Keep building. Every project is a step toward becoming a better engineer."*- 🚀 Working on **KineticTrust**, **MindVault**, and an **E-commerce Platform**
 
 ---
 

@@ -12,7 +12,7 @@ Building secure web applications, exploring AI, and continuously learning modern
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/joshna-karajada)
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-orange?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/Joshna_k123)
+[![LeetCode](https://img.shields.io/badge/LeetCode-orange?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/34CU6Fh85o/)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=24211a05q7-ui&style=for-the-badge)
 
